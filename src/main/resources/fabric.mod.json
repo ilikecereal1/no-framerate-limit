@@ -2,19 +2,20 @@
   "schemaVersion": 1,
   "id": "noframeratelimit",
   "version": "${version}",
-  "name": "No Framerate Limit",
+  "name": "No Framerate Limit Revived",
   "description": "Removes the pesky fps-limit on the title-screen.",
   "authors": [
-    "Kiana"
+    "Kiana",
+    "Isaac"
   ],
   "license": "MIT",
   "icon": "assets/noframeratelimit/icon.png",
-  "environment": "*",
+  "environment": "client",
   "mixins": [
     "noframeratelimit.mixins.json"
   ],
   "depends": {
-    "fabric-api": "*"
-  },
-  "accessWidener": "noframeratelimit.accesswidener"
+    "fabricloader": ">=0.20.1",
+    "minecraft": ">=26.1 <=26.4"
+  }
 }
